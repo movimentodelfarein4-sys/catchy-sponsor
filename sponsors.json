@@ -1,0 +1,18 @@
+[
+  {
+    "start": "2026-12-07",
+    "name": "Nome Sponsor",
+    "logo": "images/sponsor1-logo.png",
+    "image": "images/sponsor1-prodotto.jpg",
+    "discount": "-20%",
+    "url": "https://example.com/prodotto-con-sconto"
+  },
+  {
+    "start": "2026-12-14",
+    "name": "Sponsor Prossima Settimana",
+    "logo": "images/sponsor2-logo.png",
+    "image": "images/sponsor2-prodotto.jpg",
+    "discount": "-20%",
+    "url": "https://example.com/altro-prodotto"
+  }
+]
